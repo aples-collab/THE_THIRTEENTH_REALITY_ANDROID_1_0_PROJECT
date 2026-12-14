@@ -1,0 +1,8 @@
+THE THIRTEENTH REALITY Android 1.0.0
+
+Status: project scaffold prepared; APK NOT YET COMPILED.
+Source HTML: Beta 1.8.2.1 Winter Collections candidate, preserved byte-for-byte.
+Static JavaScript syntax validation: pending in this restored archive.
+Android SDK / Gradle build: pending GitHub Actions run.
+Device runtime validation: pending installation and testing on Android device.
+Creator Evolution integration: not included.
